@@ -1,0 +1,53 @@
+body {
+  font-family: sans-serif;
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+  color: white;
+}
+
+.center {
+  text-align: center;
+  margin-top: 80px;
+}
+
+button {
+  padding: 10px 20px;
+  margin: 10px;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(5, 60px);
+  gap: 10px;
+  justify-content: center;
+}
+
+.active {
+  background: green;
+  color: white;
+}
+
+.ball {
+  font-size: 50px;
+  margin: 10px;
+  animation: pop 0.5s;
+}
+
+.winner {
+  color: gold;
+  font-size: 40px;
+}
+
+.card {
+  background: rgba(255,255,255,0.1);
+  padding: 20px;
+  margin: 20px;
+  border-radius: 20px;
+}
+
+@keyframes pop {
+  0% { transform: scale(0); }
+  100% { transform: scale(1); }
+}
